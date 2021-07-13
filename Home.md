@@ -6,3 +6,5 @@
 `{{ hubs }}` all hubs of the site  
 `{{ user_drafts_count }}` user draft counter  
 `{{ user_published_articles_count }}` user posted articles count  
+`{{ user_on_moderation_articles_count }} user articles on moderation count  
+`{{ articles_on_moderation_count }}` all articles on moderation count (for moderator instance)  
