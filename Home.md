@@ -1,6 +1,9 @@
 ### Our project using folowing editors:
 * [django-ckeditor](https://github.com/django-ckeditor/django-ckeditor)
 * [django-markdown-editor](https://github.com/agusmakmun/django-markdown-editor)
+
+### Also we use html parser:
+* [BeatufulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc.ru/)
 ***
 ### The project describes the following context processors for use in all templates:
 `{{ hubs }}` all hubs of the site  
