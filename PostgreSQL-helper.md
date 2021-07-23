@@ -19,7 +19,7 @@ CONNECTION LIMIT = -1
 template=template0;
 ```
 
-## In migrations file you need to add following to set GinExtension (for GIN Index):
+## In mainapp migrations file you need to add following to set GinExtension (for GIN Index):
 ```
 from django.contrib.postgres.operations import BtreeGinExtension
 
