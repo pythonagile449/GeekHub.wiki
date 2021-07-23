@@ -10,7 +10,8 @@ pg_ctl -D /usr/local/var/postgres start
 ## Database was created with the folowing settings:
 ```
 CREATE DATABASE geekhub
-WITH OWNER = geekhub
+WITH 
+OWNER = geekhub
 ENCODING = 'UTF8'
 TABLESPACE = pg_default
 LC_COLLATE = 'ru_RU.utf-8'
