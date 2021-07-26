@@ -22,13 +22,15 @@ template=template0;
 
 ## In mainapp migrations file you need to add following to set GinExtension (for GIN Index):
 ```
-from django.contrib.postgres.operations import BtreeGinExtension
+from django.contrib.postgres.operations import UnaccentExtension, TrigramExtension, BtreeGinExtension
 
 class Migration(migrations.Migration):
     ...
 
     operations = [
         BtreeGinExtension(),
+        TrigramExtension(),
+        UnaccentExtension(),
         ...
     ]
 ```
