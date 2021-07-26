@@ -37,5 +37,5 @@ class Migration(migrations.Migration):
 
 ### Install trigram:
 [django documentation](https://docs.djangoproject.com/en/3.2/ref/contrib/postgres/lookups/#std:fieldlookup-trigram_similar)  
-Enter into your database and run command:  
+Enter into your database `psql geekhub` and run command:  
 `CREATE EXTENSION pg_trgm;`
